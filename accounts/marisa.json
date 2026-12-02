@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "bfd1505c-c4b7-4cf9-9149-80f1a9ffb1f9",
+  "name": "Marisa",
+  "salt": "Iwoo3ndX1GB2+rDFRlGvpg==",
+  "verifier": {
+    "iv": "oF+qmVt6ZVLkMJWL",
+    "ciphertext": "B/CgNuhRPgZmON19mHvSj4L05t9vZSn81V22q1RtmA7esuV761gdXuZ9ZgmSDl2KCuFoQGDzi1cX9O0Cc7m7uGWhWXwvJH7aX88="
+  },
+  "createdAt": "2026-12-02T06:54:57.980Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
