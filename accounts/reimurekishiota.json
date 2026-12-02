@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "eceb8ad3-6dd9-43d3-9d5f-04421295a082",
+  "name": "ReimuRekishiota",
+  "salt": "W+GId0BrYNrdjdLIR8Yfnw==",
+  "verifier": {
+    "iv": "CKRO0r+wWzWavWEC",
+    "ciphertext": "PJ1siggEMqTImD4RyrPNBx77+ubJVfk5iWzF/e3EswRaWd6+/hCQa5RbW8vAMzfcJZqbCcPhcz5Y+XnHu76sk1q8xn9KEFFevBo="
+  },
+  "createdAt": "2026-12-02T04:44:17.487Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
