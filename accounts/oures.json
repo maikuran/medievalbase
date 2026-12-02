@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "c8efc138-f70f-4d2f-b4fd-2453e519b3ba",
+  "name": "Oures",
+  "salt": "Mfo6EwMLiK2U/sKtKV6cHA==",
+  "verifier": {
+    "iv": "zRotmwLendfBEvKo",
+    "ciphertext": "tuqMW195OY7VjxIP0vcaySqwkPw5otmbnOP1kVuFjdn4Xvyrw7uy38ITHqVgZnU9xPd1zNiNXJ1G2KILcRCOzcvlAKss+gW4exE="
+  },
+  "createdAt": "2026-12-02T23:16:55.036Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
