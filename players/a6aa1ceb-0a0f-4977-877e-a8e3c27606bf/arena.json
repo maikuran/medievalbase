@@ -9,15 +9,15 @@
       "level": 6
     },
     {
-      "species": "sunspire",
-      "level": 4
+      "species": "star_king_void",
+      "level": 5
     },
     {
-      "species": "ember",
-      "level": 3
+      "species": "sunspire",
+      "level": 4
     }
   ],
-  "power": 1310,
-  "wins": 17,
-  "updatedAt": "2026-12-19T04:05:16.036Z"
+  "power": 1473,
+  "wins": 24,
+  "updatedAt": "2026-12-19T04:10:38.132Z"
 }
