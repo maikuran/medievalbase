@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "a6aa1ceb-0a0f-4977-877e-a8e3c27606bf",
+  "name": "Ouresu",
+  "salt": "DNABE1zkHP/uAzTVFTUujg==",
+  "verifier": {
+    "iv": "Gq3XsLZy5poszk62",
+    "ciphertext": "ttoqs/iCfudSCOmCYY7ALwlGyvliCdarAFUdng6tnESxuaImReV9PLRRijergM71ykPdppc3fMpV15SEp0xq1QGaism2noA0kg0="
+  },
+  "createdAt": "2026-12-19T01:37:06.403Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
