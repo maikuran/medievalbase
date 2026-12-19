@@ -5,19 +5,19 @@
   "playerName": "Saikyou_nokami",
   "roster": [
     {
-      "species": "ember",
-      "level": 3
+      "species": "meteor",
+      "level": 4
     },
     {
       "species": "tide",
-      "level": 3
+      "level": 4
     },
     {
       "species": "thorn",
-      "level": 3
+      "level": 4
     }
   ],
-  "power": 865,
+  "power": 1104,
   "wins": 7,
-  "updatedAt": "2026-12-19T09:42:20.985Z"
+  "updatedAt": "2026-12-19T09:46:20.163Z"
 }
