@@ -1,0 +1,23 @@
+{
+  "format": "medievalville-arena-roster",
+  "version": 1,
+  "accountId": "a6aa1ceb-0a0f-4977-877e-a8e3c27606bf",
+  "playerName": "Ouresu",
+  "roster": [
+    {
+      "species": "ten",
+      "level": 5
+    },
+    {
+      "species": "tide",
+      "level": 2
+    },
+    {
+      "species": "sunspire",
+      "level": 2
+    }
+  ],
+  "power": 1157,
+  "wins": 17,
+  "updatedAt": "2026-12-19T01:40:18.302Z"
+}
