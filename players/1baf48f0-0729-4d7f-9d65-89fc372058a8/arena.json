@@ -1,0 +1,23 @@
+{
+  "format": "medievalville-arena-roster",
+  "version": 1,
+  "accountId": "1baf48f0-0729-4d7f-9d65-89fc372058a8",
+  "playerName": "Saikyou_nokami",
+  "roster": [
+    {
+      "species": "ember",
+      "level": 3
+    },
+    {
+      "species": "tide",
+      "level": 3
+    },
+    {
+      "species": "thorn",
+      "level": 3
+    }
+  ],
+  "power": 865,
+  "wins": 7,
+  "updatedAt": "2026-12-19T09:42:20.985Z"
+}
