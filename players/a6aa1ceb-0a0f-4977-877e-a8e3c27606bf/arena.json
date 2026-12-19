@@ -6,18 +6,18 @@
   "roster": [
     {
       "species": "ten",
-      "level": 6
+      "level": 7
     },
     {
       "species": "star_king_void",
-      "level": 5
+      "level": 7
     },
     {
       "species": "sunspire",
-      "level": 4
+      "level": 6
     }
   ],
-  "power": 1473,
-  "wins": 24,
-  "updatedAt": "2026-12-19T04:10:38.132Z"
+  "power": 1667,
+  "wins": 30,
+  "updatedAt": "2026-12-19T04:20:09.303Z"
 }
