@@ -5,19 +5,19 @@
   "playerName": "ReimuRekishiota",
   "roster": [
     {
+      "species": "star_king_void",
+      "level": 7
+    },
+    {
       "species": "ten",
       "level": 7
     },
     {
       "species": "sunspire",
       "level": 4
-    },
-    {
-      "species": "tide",
-      "level": 4
     }
   ],
-  "power": 1392,
-  "wins": 22,
-  "updatedAt": "2026-12-19T01:42:12.979Z"
+  "power": 1600,
+  "wins": 50,
+  "updatedAt": "2026-12-19T02:45:31.627Z"
 }
