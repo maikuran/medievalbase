@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "1baf48f0-0729-4d7f-9d65-89fc372058a8",
+  "name": "Saikyou_nokami",
+  "salt": "a2i+KWSDADNDS6ZzlFGaHA==",
+  "verifier": {
+    "iv": "jmWTyyRU9jxbSzyU",
+    "ciphertext": "itxk1sT0IlAv0JL9pUhRoWVt23k1vqqAGwTPVn+/UREKOjv1tpAODVA43NPTXxjcsYjmRXDa3191KAgWeDRXk+BLX5HLeAsnd+g="
+  },
+  "createdAt": "2026-12-19T09:35:52.669Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
