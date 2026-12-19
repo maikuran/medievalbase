@@ -6,7 +6,7 @@
   "roster": [
     {
       "species": "ten",
-      "level": 9
+      "level": 10
     },
     {
       "species": "star_king_void",
@@ -17,7 +17,7 @@
       "level": 7
     }
   ],
-  "power": 1803,
-  "wins": 95,
-  "updatedAt": "2026-12-19T08:08:34.816Z"
+  "power": 1853,
+  "wins": 98,
+  "updatedAt": "2026-12-19T08:17:48.945Z"
 }
