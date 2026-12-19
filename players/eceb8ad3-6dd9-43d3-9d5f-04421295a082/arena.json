@@ -1,0 +1,23 @@
+{
+  "format": "medievalville-arena-roster",
+  "version": 1,
+  "accountId": "eceb8ad3-6dd9-43d3-9d5f-04421295a082",
+  "playerName": "ReimuRekishiota",
+  "roster": [
+    {
+      "species": "ten",
+      "level": 7
+    },
+    {
+      "species": "sunspire",
+      "level": 4
+    },
+    {
+      "species": "tide",
+      "level": 4
+    }
+  ],
+  "power": 1392,
+  "wins": 22,
+  "updatedAt": "2026-12-19T01:42:12.979Z"
+}
