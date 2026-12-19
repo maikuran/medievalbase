@@ -6,18 +6,18 @@
   "roster": [
     {
       "species": "ember",
-      "level": 3
+      "level": 4
     },
     {
       "species": "tide",
-      "level": 1
+      "level": 3
     },
     {
       "species": "thorn",
-      "level": 1
+      "level": 4
     }
   ],
-  "power": 732,
-  "wins": 0,
-  "updatedAt": "2026-12-19T04:33:32.690Z"
+  "power": 931,
+  "wins": 5,
+  "updatedAt": "2026-12-19T04:54:45.251Z"
 }
