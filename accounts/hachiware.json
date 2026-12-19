@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "637e1bc9-754b-49ec-bcbc-a5e85dd41e3f",
+  "name": "Hachiware",
+  "salt": "PmXCjJEQ8U38DhqVDUUmMA==",
+  "verifier": {
+    "iv": "4zDiIAS1QpIHKAxl",
+    "ciphertext": "k8t06X+a8ZwKKel0ospefMT+lxuiyyUziJHjyt0AeJIVovnzUtIi3iROfWdeQNvEiyuwz8SJYwbzgPxR30FgD+Mwtygj8znads4="
+  },
+  "createdAt": "2026-12-19T04:32:43.206Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
