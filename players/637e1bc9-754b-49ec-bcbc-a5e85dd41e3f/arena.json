@@ -5,19 +5,19 @@
   "playerName": "Hachiware",
   "roster": [
     {
-      "species": "ember",
+      "species": "meteor",
+      "level": 4
+    },
+    {
+      "species": "thorn",
       "level": 4
     },
     {
       "species": "tide",
       "level": 3
-    },
-    {
-      "species": "thorn",
-      "level": 4
     }
   ],
-  "power": 931,
+  "power": 1071,
   "wins": 5,
-  "updatedAt": "2026-12-19T04:54:45.251Z"
+  "updatedAt": "2026-12-19T09:02:41.605Z"
 }
