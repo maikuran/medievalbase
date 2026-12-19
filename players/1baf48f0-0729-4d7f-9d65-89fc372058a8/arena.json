@@ -5,12 +5,12 @@
   "playerName": "Saikyou_nokami",
   "roster": [
     {
-      "species": "thalassyr",
-      "level": 6
-    },
-    {
       "species": "meteor",
       "level": 5
+    },
+    {
+      "species": "thalassyr",
+      "level": 6
     },
     {
       "species": "ember",
@@ -19,5 +19,5 @@
   ],
   "power": 1252,
   "wins": 12,
-  "updatedAt": "2026-12-19T09:57:16.308Z"
+  "updatedAt": "2026-12-19T22:55:25.295Z"
 }
