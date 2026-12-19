@@ -1,0 +1,23 @@
+{
+  "format": "medievalville-arena-roster",
+  "version": 1,
+  "accountId": "637e1bc9-754b-49ec-bcbc-a5e85dd41e3f",
+  "playerName": "Hachiware",
+  "roster": [
+    {
+      "species": "ember",
+      "level": 3
+    },
+    {
+      "species": "tide",
+      "level": 1
+    },
+    {
+      "species": "thorn",
+      "level": 1
+    }
+  ],
+  "power": 732,
+  "wins": 0,
+  "updatedAt": "2026-12-19T04:33:32.690Z"
+}
