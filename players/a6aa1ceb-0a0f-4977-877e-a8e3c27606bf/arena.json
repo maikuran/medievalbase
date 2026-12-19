@@ -6,18 +6,18 @@
   "roster": [
     {
       "species": "ten",
-      "level": 5
-    },
-    {
-      "species": "tide",
-      "level": 2
+      "level": 6
     },
     {
       "species": "sunspire",
-      "level": 2
+      "level": 4
+    },
+    {
+      "species": "ember",
+      "level": 3
     }
   ],
-  "power": 1157,
+  "power": 1310,
   "wins": 17,
-  "updatedAt": "2026-12-19T02:44:08.935Z"
+  "updatedAt": "2026-12-19T04:05:16.036Z"
 }
