@@ -6,18 +6,18 @@
   "roster": [
     {
       "species": "meteor",
-      "level": 5
+      "level": 7
     },
     {
       "species": "thalassyr",
-      "level": 6
+      "level": 7
     },
     {
       "species": "ember",
-      "level": 4
+      "level": 7
     }
   ],
-  "power": 1252,
-  "wins": 12,
-  "updatedAt": "2026-12-19T22:55:25.295Z"
+  "power": 1471,
+  "wins": 22,
+  "updatedAt": "2026-12-20T07:16:44.308Z"
 }
