@@ -10,14 +10,14 @@
     },
     {
       "species": "tide",
-      "level": 5
+      "level": 6
     },
     {
       "species": "thorn",
-      "level": 5
+      "level": 6
     }
   ],
-  "power": 1299,
+  "power": 1366,
   "wins": 16,
-  "updatedAt": "2026-12-20T01:21:59.518Z"
+  "updatedAt": "2026-12-20T01:24:01.320Z"
 }
