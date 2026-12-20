@@ -9,15 +9,15 @@
       "level": 6
     },
     {
-      "species": "tide",
-      "level": 5
+      "species": "meteor",
+      "level": 4
     },
     {
       "species": "bloom",
       "level": 4
     }
   ],
-  "power": 1126,
+  "power": 1234,
   "wins": 13,
-  "updatedAt": "2026-12-20T06:57:47.369Z"
+  "updatedAt": "2026-12-20T06:59:16.861Z"
 }
