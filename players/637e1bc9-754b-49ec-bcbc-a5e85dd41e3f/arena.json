@@ -6,18 +6,18 @@
   "roster": [
     {
       "species": "meteor",
-      "level": 4
-    },
-    {
-      "species": "thorn",
-      "level": 4
+      "level": 5
     },
     {
       "species": "tide",
       "level": 3
+    },
+    {
+      "species": "thorn",
+      "level": 4
     }
   ],
-  "power": 1071,
-  "wins": 5,
-  "updatedAt": "2026-12-19T09:02:41.605Z"
+  "power": 1114,
+  "wins": 8,
+  "updatedAt": "2026-12-20T00:17:00.210Z"
 }
