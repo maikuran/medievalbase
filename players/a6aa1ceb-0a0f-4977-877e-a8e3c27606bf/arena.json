@@ -5,11 +5,11 @@
   "playerName": "Ouresu",
   "roster": [
     {
-      "species": "ten",
+      "species": "star_king_void",
       "level": 7
     },
     {
-      "species": "star_king_void",
+      "species": "amethyst",
       "level": 7
     },
     {
@@ -17,7 +17,7 @@
       "level": 7
     }
   ],
-  "power": 1701,
-  "wins": 31,
-  "updatedAt": "2026-12-19T09:07:29.371Z"
+  "power": 1565,
+  "wins": 45,
+  "updatedAt": "2026-12-20T00:04:15.131Z"
 }
