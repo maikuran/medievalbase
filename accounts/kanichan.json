@@ -1,0 +1,17 @@
+{
+  "format": "medievalville-account",
+  "version": 1,
+  "id": "5af2ea54-7c05-401c-b89f-c45b3aeccf0b",
+  "name": "kanichan",
+  "salt": "5TqcovuJ0DJmtdz0+lXa9g==",
+  "verifier": {
+    "iv": "+WQ1YfsWGwDy5rIi",
+    "ciphertext": "7eZjRyQnM7HYiQvF7stkoZndfPIsGaiTfkWpQOvJbSeF5QV4jUr8qie8tLSJa39K7v9QmVtVOgqV2hWsm49vAXUK6bck1wwPipI="
+  },
+  "createdAt": "2026-12-20T00:36:03.825Z",
+  "repo": {
+    "owner": "maikuran",
+    "name": "medievalbase",
+    "branch": "main"
+  }
+}
