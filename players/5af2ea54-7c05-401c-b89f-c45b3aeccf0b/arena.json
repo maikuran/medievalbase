@@ -1,0 +1,23 @@
+{
+  "format": "medievalville-arena-roster",
+  "version": 1,
+  "accountId": "5af2ea54-7c05-401c-b89f-c45b3aeccf0b",
+  "playerName": "kanichan",
+  "roster": [
+    {
+      "species": "ember",
+      "level": 2
+    },
+    {
+      "species": "tide",
+      "level": 2
+    },
+    {
+      "species": "thorn",
+      "level": 2
+    }
+  ],
+  "power": 765,
+  "wins": 2,
+  "updatedAt": "2026-12-20T00:38:24.340Z"
+}
