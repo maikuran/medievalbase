@@ -5,19 +5,19 @@
   "playerName": "kanichan",
   "roster": [
     {
-      "species": "ember",
-      "level": 3
+      "species": "tidecrest",
+      "level": 6
     },
     {
       "species": "tide",
       "level": 5
     },
     {
-      "species": "thorn",
-      "level": 2
+      "species": "bloom",
+      "level": 4
     }
   ],
-  "power": 898,
-  "wins": 8,
-  "updatedAt": "2026-12-20T01:35:35.483Z"
+  "power": 1126,
+  "wins": 13,
+  "updatedAt": "2026-12-20T06:57:47.369Z"
 }
